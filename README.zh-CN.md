@@ -23,6 +23,8 @@ codex plugin add cwyz@cwyz
 codex mcp login cwyz
 ```
 
+终端提示 `codex: command not found`，而你的 Mac 上装了 ChatGPT 应用：把 `codex` 换成应用自带的 `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex`。
+
 登录在浏览器里的 cwyz.com 完成，不用复制 Key。检查工具和入门课不登录也能用。
 
 ## 装好后可以这样说

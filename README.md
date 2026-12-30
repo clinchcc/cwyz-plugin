@@ -23,6 +23,8 @@ codex plugin add cwyz@cwyz
 codex mcp login cwyz
 ```
 
+If the terminal says `codex: command not found` and you have the ChatGPT app on a Mac, use the copy inside it: `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex`.
+
 You sign in on cwyz.com in your browser. There is no key to copy. The checkers and the beginner lessons work without an account.
 
 ## Try it
