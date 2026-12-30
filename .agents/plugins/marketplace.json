@@ -1,0 +1,26 @@
+{
+  "name": "cwyz",
+  "owner": {
+    "name": "CWYZ"
+  },
+  "metadata": {
+    "description": "The CWYZ plugin: agent skills, AI tutorials and free checkers."
+  },
+  "plugins": [
+    {
+      "name": "cwyz",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cwyz"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ],
+  "interface": {
+    "displayName": "CWYZ"
+  }
+}

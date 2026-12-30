@@ -1,0 +1,21 @@
+{
+  "name": "cwyz",
+  "version": "0.1.0",
+  "description": "Find and install 1,400+ agent skills, follow step-by-step AI tutorials, and check SKILL.md, CLAUDE.md and MCP config files with CWYZ.",
+  "author": {
+    "name": "CWYZ",
+    "url": "https://cwyz.com"
+  },
+  "homepage": "https://cwyz.com/mcp",
+  "repository": "https://github.com/clinchcc/cwyz-plugin",
+  "license": "MIT",
+  "keywords": [
+    "cwyz",
+    "agent-skills",
+    "tutorials",
+    "mcp",
+    "claude-md",
+    "skill-md"
+  ],
+  "privacyPolicyUrl": "https://cwyz.com/privacy-policy"
+}

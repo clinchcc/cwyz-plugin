@@ -1,0 +1,43 @@
+{
+  "name": "cwyz",
+  "version": "0.1.0",
+  "description": "Find and install 1,400+ agent skills, follow step-by-step AI tutorials, and check SKILL.md, CLAUDE.md and MCP config files with CWYZ.",
+  "author": {
+    "name": "CWYZ",
+    "url": "https://cwyz.com"
+  },
+  "homepage": "https://cwyz.com/mcp",
+  "repository": "https://github.com/clinchcc/cwyz-plugin",
+  "license": "MIT",
+  "keywords": [
+    "cwyz",
+    "agent-skills",
+    "tutorials",
+    "mcp",
+    "claude-md",
+    "skill-md"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CWYZ",
+    "shortDescription": "Skills and tutorials your agent can run",
+    "longDescription": "Find and install 1,400+ agent skills, follow step-by-step AI tutorials, and check SKILL.md, CLAUDE.md and MCP config files with CWYZ.",
+    "developerName": "CWYZ",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://cwyz.com",
+    "privacyPolicyURL": "https://cwyz.com/privacy-policy",
+    "termsOfServiceURL": "https://cwyz.com/terms-of-service",
+    "defaultPrompt": [
+      "Find a CWYZ skill that turns a photo into a dance video.",
+      "I am new to AI agents. Teach me with a CWYZ tutorial.",
+      "Check whether my CLAUDE.md is too long."
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
